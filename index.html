@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Aji Ihsan Bayumi — Software Developer Portfolio. Specializing in Laravel, PHP, JavaScript, and scalable web applications.">
+  <meta name="author" content="Aji Ihsan Bayumi">
+  <meta name="keywords" content="Aji Ihsan Bayumi, Software Developer, Web Developer, Laravel, PHP, Portfolio">
+  <title>Aji Ihsan Bayumi | Software Developer Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400&display=swap"
+    rel="stylesheet">
+
+  <!-- Material Symbols -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#Hero" class="header__logo">Aji Ihsan Bayumi</a>
+
+      <!-- Desktop Nav -->
+      <nav class="header__nav" id="desktop-nav" aria-label="Main navigation">
+        <a class="nav-link nav-link--active" href="#About">About</a>
+        <a class="nav-link" href="#Experience">Experience</a>
+        <a class="nav-link" href="#Projects">Projects</a>
+        <a class="nav-link" href="#Skills">Skills</a>
+        <a class="nav-link" href="#Contact">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn-primary header__cv-btn" href="assets/cv-aji-ihsan-bayumi.pdf" target="_blank" id="download-cv-header">Download CV</a>
+
+        <!-- Hamburger (mobile only) -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
+    <a class="mobile-menu__link mobile-menu__link--active" href="#About">About</a>
+    <a class="mobile-menu__link" href="#Experience">Experience</a>
+    <a class="mobile-menu__link" href="#Projects">Projects</a>
+    <a class="mobile-menu__link" href="#Skills">Skills</a>
+    <a class="mobile-menu__link" href="#Contact">Contact</a>
+    <a class="btn-primary mobile-menu__cta" href="assets/cv-aji-ihsan-bayumi.pdf" target="_blank" id="download-cv-mobile">Download CV</a>
+  </div>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+
+    <!-- ────── HERO SECTION ────── -->
+    <section class="hero section" id="Hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <h1 class="text-display">
+              Crafting Digital <span class="gradient-text">Experiences</span> with Precision
+            </h1>
+            <p class="text-body-lg hero__subtitle">
+              Software Developer | Web Developer | Information Technology Graduate. Specializing in building scalable
+              web applications and intuitive user interfaces.
+            </p>
+            <div class="hero__actions">
+              <a class="btn-primary" href="#Contact" id="cta-contact">
+                Contact Me
+                <span class="material-symbols-outlined" style="font-size:20px">arrow_forward</span>
+              </a>
+              <a class="btn-outline" href="assets/cv-aji-ihsan-bayumi.pdf" target="_blank" id="cta-download-cv">Download CV</a>
+            </div>
+          </div>
+
+          <div class="hero__image-wrap">
+            <div class="hero__image-container">
+              <div class="hero__image-glow"></div>
+              <div class="hero__image-frame">
+                <img src="assets/img/ajiIhsan.png" alt="Aji Ihsan Bayumi — Software Developer" loading="eager">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────── ABOUT ME & STRENGTHS ────── -->
+    <section class="section animate-on-scroll" id="About">
+      <div class="container">
+        <div class="about__grid">
+          <!-- Left: About content -->
+          <div class="about__main">
+            <h2 class="text-headline-lg">About <span class="text-primary">Me</span></h2>
+            <div class="card about__card">
+              <div class="about__card-content">
+                <p class="text-body-lg">
+                  I am a dedicated Information Technology graduate with a passion for developing efficient, scalable,
+                  and user-centric software solutions. My journey in tech is driven by a deep curiosity for system
+                  analysis and a commitment to high-quality code standards.
+                </p>
+                <div class="about__details">
+                  <div class="about__detail-group">
+                    <h3 class="about__detail-title">Career Objectives</h3>
+                    <p class="text-body-md">Aiming to leverage my technical skills in a dynamic software engineering
+                      role where I can contribute to innovative projects and grow with a professional team.</p>
+                  </div>
+                  <div class="about__detail-group">
+                    <h3 class="about__detail-title">Education</h3>
+                    <p class="text-body-md font-semibold" style="color: var(--color-on-surface)">STTIKOM Insan Unggul
+                    </p>
+                    <p class="text-body-md">Bachelor of Information Technology</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Strengths -->
+          <div class="about__sidebar">
+            <h2 class="text-headline-lg">Strengths</h2>
+            <div style="display:flex;flex-direction:column;gap:12px">
+              <div class="strength-item">
+                <div class="icon-box">
+                  <span class="material-symbols-outlined">psychology</span>
+                </div>
+                <span class="strength-item__label">Problem Solving</span>
+              </div>
+              <div class="strength-item">
+                <div class="icon-box">
+                  <span class="material-symbols-outlined">groups</span>
+                </div>
+                <span class="strength-item__label">Team Collaboration</span>
+              </div>
+              <div class="strength-item">
+                <div class="icon-box">
+                  <span class="material-symbols-outlined">bolt</span>
+                </div>
+                <span class="strength-item__label">Fast Learning</span>
+              </div>
+              <div class="strength-item">
+                <div class="icon-box">
+                  <span class="material-symbols-outlined">analytics</span>
+                </div>
+                <span class="strength-item__label">System Analysis</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────── SKILLS SECTION ────── -->
+    <section class="section section--surface animate-on-scroll" id="Skills">
+      <div class="container">
+        <h2 class="text-headline-lg section__title">Tech <span class="text-primary">Stack</span></h2>
+        <div class="skills-marquee">
+          <div class="skills-marquee__content">
+            <!-- Set 1 -->
+            <div class="skill-card">
+              <div class="skill-card__icon">
+                <span class="material-symbols-outlined">php</span>
+              </div>
+              <span class="skill-card__label">PHP</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon">
+                <span class="material-symbols-outlined">javascript</span>
+              </div>
+              <span class="skill-card__label">JS</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon">
+                <span class="material-symbols-outlined">deployed_code</span>
+              </div>
+              <span class="skill-card__label">Laravel</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon">
+                <span class="material-symbols-outlined">css</span>
+              </div>
+              <span class="skill-card__label">Tailwind</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon">
+                <span class="material-symbols-outlined">database</span>
+              </div>
+              <span class="skill-card__label">MySQL</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon">
+                <span class="material-symbols-outlined">account_tree</span>
+              </div>
+              <span class="skill-card__label">Git</span>
+            </div>
+            <!-- Set 2 (Duplicated for seamless scrolling) -->
+            <div class="skill-card">
+              <div class="skill-card__icon">
+                <span class="material-symbols-outlined">php</span>
+              </div>
+              <span class="skill-card__label">PHP</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon">
+                <span class="material-symbols-outlined">javascript</span>
+              </div>
+              <span class="skill-card__label">JS</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon">
+                <span class="material-symbols-outlined">deployed_code</span>
+              </div>
+              <span class="skill-card__label">Laravel</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon">
+                <span class="material-symbols-outlined">css</span>
+              </div>
+              <span class="skill-card__label">Tailwind</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon">
+                <span class="material-symbols-outlined">database</span>
+              </div>
+              <span class="skill-card__label">MySQL</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon">
+                <span class="material-symbols-outlined">account_tree</span>
+              </div>
+              <span class="skill-card__label">Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────── EXPERIENCE & EDUCATION ────── -->
+    <section class="section animate-on-scroll" id="Experience">
+      <div class="container">
+        <div class="experience__grid">
+          <!-- Work History -->
+          <div class="timeline">
+            <h2 class="text-headline-lg timeline__title">Work <span class="text-primary">History</span></h2>
+            <div class="timeline__track">
+              <div class="timeline__item">
+                <span class="timeline__dot"></span>
+                <div class="timeline__content">
+                  <span class="time-tag">Januari 2024 - Sekarang</span>
+                  <h3 class="text-headline-md timeline__role">Freelance</h3>
+                  <p class="text-body-md timeline__company" style="color:var(--color-on-surface)">
+                    PT Pelabuhan Cilegon Mandiri
+                  </p>
+                  <ul class="timeline__list text-body-md">
+                    <li>Maintained procurement databases and ensured accuracy of purchasing records and documentation.
+                    </li>
+                    <li>Prepared procurement-related documents in compliance with company policies and operational
+                      procedures.</li>
+                    <li>Performed monthly inventory audits (stock opname) and reconciled inventory discrepancies.</li>
+                    <li>Processed Purchase Orders (PO) and monitored procurement transactions throughout the purchasing
+                      cycle.</li>
+                    <li>Generated procurement reports and organized PO data by vendor and product category for
+                      management review.</li>
+                    <li>Developed an internal Asset and Inventory Management System to streamline asset tracking,
+                      inventory monitoring, and reporting processes.</li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+            <div class="timeline__track">
+              <div class="timeline__item">
+                <span class="timeline__dot"></span>
+                <div class="timeline__content">
+                  <span class="time-tag">October 2025 - July 2026</span>
+                  <h3 class="text-headline-md timeline__role">Procurement Officer</h3>
+                  <p class="text-body-md timeline__company" style="color:var(--color-on-surface)">
+                    PT Pelabuhan Cilegon Mandiri
+                  </p>
+                  <ul class="timeline__list text-body-md">
+                    <li>Maintained procurement databases and ensured accuracy of purchasing records and documentation.
+                    </li>
+                    <li>Prepared procurement-related documents in compliance with company policies and operational
+                      procedures.</li>
+                    <li>Performed monthly inventory audits (stock opname) and reconciled inventory discrepancies.</li>
+                    <li>Processed Purchase Orders (PO) and monitored procurement transactions throughout the purchasing
+                      cycle.</li>
+                    <li>Generated procurement reports and organized PO data by vendor and product category for
+                      management review.</li>
+                    <li>Developed an internal Asset and Inventory Management System to streamline asset tracking,
+                      inventory monitoring, and reporting processes.</li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+            <div class="timeline__track">
+              <div class="timeline__item">
+                <span class="timeline__dot"></span>
+                <div class="timeline__content">
+                  <span class="time-tag">July 2024 - August 2024</span>
+                  <h3 class="text-headline-md timeline__role">System Analyst</h3>
+                  <p class="text-body-md timeline__company" style="color:var(--color-on-surface)">
+                    PT Krakatau Information Technology
+                  </p>
+                  <ul class="timeline__list text-body-md">
+                    <li>Analyzed business requirements and existing workflows for a web-based Call Center Information
+                      System.</li>
+                    <li>Designed system models using Unified Modeling Language (UML), including Use Case, Activity,
+                      Sequence, and Class Diagrams.</li>
+                    <li>Prepared system documentation and functional specifications to support software development
+                      processes.</li>
+                    <li>Collaborated with stakeholders to identify system improvements and optimize business processes.
+                    </li>
+                    <li>Contributed to the planning and design of a website-based information system solution.</li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+            <div class="timeline__track">
+              <div class="timeline__item">
+                <span class="timeline__dot"></span>
+                <div class="timeline__content">
+                  <span class="time-tag">June 2019 - July 2019</span>
+                  <h3 class="text-headline-md timeline__role">Administration</h3>
+                  <p class="text-body-md timeline__company" style="color:var(--color-on-surface)">
+                    PT Krakatau Steel Persero Tbk
+                  </p>
+                  <ul class="timeline__list text-body-md">
+                    <li>Assisted administrative operations and ensured efficient document management processes.</li>
+                    <li>Organized and maintained operational documents to support daily business activities.</li>
+                    <li>Prepared, filed, and archived company documents in accordance with administrative procedures.
+                    </li>
+                    <li>Served as a meeting secretary by recording meeting minutes and documenting key discussions.</li>
+                    <li>Supported internal coordination and reporting activities across departments.</li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Education & Certs -->
+          <div class="timeline">
+            <h2 class="text-headline-lg timeline__title">Education &amp; <span class="text-primary">Certs</span></h2>
+            <div class="timeline__track">
+              <div class="timeline__item">
+                <span class="timeline__dot"></span>
+                <div class="timeline__content">
+                  <span class="time-tag">Graduated 2025</span>
+                  <h3 class="text-headline-md timeline__role">Bachelor of IT</h3>
+                  <p class="text-body-md">STTIKOM Insan Unggul</p>
+                  <p class="text-body-md">GPA : 3.68</p>
+                </div>
+                <div class="timeline__content">
+                  <span class="time-tag">2018 - 2021</span>
+                  <h3 class="text-headline-md timeline__role">Vocational High School in Software Engineering
+                  </h3>
+                  <p class="text-body-md">SMK Negeri 1 Anyar</p>
+                  <p class="text-body-md">Final Score: 90/100</p>
+                </div>
+              </div>
+              <div class="timeline__item" style="padding-top:16px">
+                <span class="timeline__dot timeline__dot--muted"></span>
+                <div class="certs__section">
+                  <h3 class="certs__label">Certifications</h3>
+                  <div class="certs__grid">
+                    <div class="cert-card">
+                      <span class="text-body-md cert-card__name">Junior Programming</span>
+                      <span class="material-symbols-outlined cert-card__icon">verified</span>
+                    </div>
+                  </div>
+                  <div class="certs__grid">
+                    <div class="cert-card">
+                      <span class="text-body-md cert-card__name">Vocational Competency Certification in Software
+                        Engineering</span>
+                      <span class="material-symbols-outlined cert-card__icon">verified</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────── PROJECTS SECTION ────── -->
+    <section class="section section--surface animate-on-scroll" id="Projects">
+      <div class="container">
+        <div class="projects__header">
+          <div class="projects__header-text">
+            <h2 class="text-headline-lg">Selected <span class="text-primary">Projects</span></h2>
+            <p class="text-body-lg">A showcase of systems developed during my academic and professional journey.</p>
+          </div>
+          <div class="projects__actions">
+            <button class="btn-icon" id="view-grid" aria-label="Grid view">
+              <span class="material-symbols-outlined">grid_view</span>
+            </button>
+            <button class="btn-icon" id="view-list" aria-label="List view">
+              <span class="material-symbols-outlined">view_list</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Project 1 -->
+          <div class="card project-card">
+            <div class="project-card__image">
+              <img
+                src="assets/img/inventory.png"
+                alt="Asset and Inventory Management System" loading="lazy">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__cta">
+                <a href="#" class="project-card__cta-btn">View Details</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Asset & Inventory Management</h3>
+              </div>
+              <p class="text-body-md">Sistem informasi manajemen aset dan inventaris internal untuk melacak dan memonitor data barang masuk, keluar, dan sisa stok secara efisien.</p>
+              <div class="project-card__tags">
+                <span class="tag">Laravel</span>
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="card project-card">
+            <div class="project-card__image">
+              <img
+                src="assets/img/selayar.png"
+                alt="Sistem Pembayaran SPP" loading="lazy">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__cta">
+                <a href="#" class="project-card__cta-btn">View Details</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Pembayaran SPP SMKN 5 Selayar</h3>
+              </div>
+              <p class="text-body-md">Mengembangkan sistem pembayaran SPP berbasis web untuk mendukung digitalisasi proses administrasi keuangan sekolah, pencatatan, serta laporan otomatis.</p>
+              <div class="project-card__tags">
+                <span class="tag">Laravel</span>
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="card project-card">
+            <div class="project-card__image">
+              <img
+                src="assets/img/system_analis.png"
+                alt="Sistem Call Center PT KIT" loading="lazy">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__cta">
+                <a href="#" class="project-card__cta-btn">View Details</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Sistem Call Center PT KIT</h3>
+              </div>
+              <p class="text-body-md">Merancang sistem call center berbasis web untuk meningkatkan efektivitas layanan pelanggan, monitoring tiket layanan, dan kualitas pelayanan.</p>
+              <div class="project-card__tags">
+                <span class="tag">System Analysis</span>
+                <span class="tag">UML</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="card project-card">
+            <div class="project-card__image">
+              <img
+                src="assets/img/lemmes.png"
+                alt="Website Lemmes" loading="lazy">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__cta">
+                <a href="#" class="project-card__cta-btn">View Details</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Website Lemmes (LMS)</h3>
+              </div>
+              <p class="text-body-md">Pengembangan antarmuka website Learning Management System (LMS) berbasis web untuk mendukung proses pembelajaran digital yang responsif dan user-friendly.</p>
+              <div class="project-card__tags">
+                <span class="tag">HTML</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Tailwind CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="card project-card">
+            <div class="project-card__image">
+              <img
+                src="assets/img/Disdukcapil.png"
+                alt="Sistem Pelayanan Disdukcapil" loading="lazy">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__cta">
+                <a href="#" class="project-card__cta-btn">View Details</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Sistem Pelayanan Disdukcapil</h3>
+              </div>
+              <p class="text-body-md">Sistem administrasi pelayanan kependudukan untuk memfasilitasi birokrasi digital serta interaksi langsung dengan masyarakat.</p>
+              <div class="project-card__tags">
+                <span class="tag">Laravel</span>
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 -->
+          <div class="card project-card">
+            <div class="project-card__image">
+              <img
+                src="assets/img/gathan.png"
+                alt="Sistem Informasi Keuangan Berbasis Akuntansi" loading="lazy">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__cta">
+                <a href="#" class="project-card__cta-btn">View Details</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Sistem Akuntansi PT Gathan</h3>
+              </div>
+              <p class="text-body-md">Mengembangkan sistem informasi keuangan berbasis web yang mencakup pengelolaan transaksi, pencatatan jurnal, dan penyusunan laporan keuangan.</p>
+              <div class="project-card__tags">
+                <span class="tag">Laravel</span>
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 7 -->
+          <div class="card project-card">
+            <div class="project-card__image">
+              <img
+                src="assets/img/klinik_hayati.png"
+                alt="Website Klinik Hayati Medika" loading="lazy">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__cta">
+                <a href="#" class="project-card__cta-btn">View Details</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Klinik Hayati Medika</h3>
+              </div>
+              <p class="text-body-md">Mengembangkan website berbasis web guna meningkatkan efisiensi layanan, kemudahan pendaftaran, dan pengelolaan data pasien klinik.</p>
+              <div class="project-card__tags">
+                <span class="tag">Laravel</span>
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 8 -->
+          <div class="card project-card">
+            <div class="project-card__image">
+              <img
+                src="assets/img/man2cilegon.png"
+                alt="Pengelolaan Data Pelanggaran MAN 2 Cilegon" loading="lazy">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__cta">
+                <a href="#" class="project-card__cta-btn">View Details</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Data Pelanggaran MAN 2 Cilegon</h3>
+              </div>
+              <p class="text-body-md">Pengembangan sistem informasi berbasis web untuk mengelola data pelanggaran dan prestasi siswa secara terintegrasi di MAN 2 Kota Cilegon.</p>
+              <div class="project-card__tags">
+                <span class="tag">Laravel</span>
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 9 -->
+          <div class="card project-card">
+            <div class="project-card__image">
+              <img
+                src="assets/img/tracer_study.png"
+                alt="Sistem Tracer Study Alumni" loading="lazy">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__cta">
+                <a href="#" class="project-card__cta-btn">View Details</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Tracer Study & Chatbot</h3>
+              </div>
+              <p class="text-body-md">Sistem informasi tracer study berbasis web dilengkapi integrasi chatbot WhatsApp untuk pengiriman notifikasi dan broadcast pesan otomatis.</p>
+              <div class="project-card__tags">
+                <span class="tag">Laravel</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">Node.js</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 10 -->
+          <div class="card project-card">
+            <div class="project-card__image">
+              <img
+                src="assets/img/AbsenQR.png"
+                alt="Sistem Absensi Dynamic QR Code" loading="lazy">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__cta">
+                <a href="#" class="project-card__cta-btn">View Details</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Absensi QR Code Caffe NusaAe</h3>
+              </div>
+              <p class="text-body-md">Sistem absensi pegawai menggunakan dynamic QR Code untuk Caffe NusaAe Cilegon guna memudahkan pencatatan kehadiran yang akurat dan real-time.</p>
+              <div class="project-card__tags">
+                <span class="tag">Laravel</span>
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────── CONTACT SECTION ────── -->
+    <section class="section animate-on-scroll" id="Contact">
+      <div class="container">
+        <div class="card contact__card">
+          <div class="contact__grid">
+            <!-- Info Side -->
+            <div class="contact__info">
+              <h2 class="text-headline-lg">Let's <span class="text-primary">Talk</span></h2>
+              <p class="text-body-lg">Have a project in mind or want to discuss technical collaboration? Reach out and
+                I'll get back to you as soon as possible.</p>
+              <div class="contact__details">
+                <div class="contact-item">
+                  <div class="icon-box--lg">
+                    <span class="material-symbols-outlined"
+                      style="font-size:24px;color:var(--color-primary)">mail</span>
+                  </div>
+                  <div class="contact-item__text">
+                    <span class="contact-item__label">Email</span>
+                    <span class="contact-item__value contact-item__value--mono">ajiihsanbayumi@gmail.com</span>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="icon-box--lg">
+                    <span class="material-symbols-outlined"
+                      style="font-size:24px;color:var(--color-primary)">location_on</span>
+                  </div>
+                  <div class="contact-item__text">
+                    <span class="contact-item__label">Location</span>
+                    <span class="contact-item__value">Banten, Indonesia</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Form Side -->
+            <div class="contact__form-wrap">
+              <form class="contact-form" id="contact-form" onsubmit="event.preventDefault()">
+                <div class="contact-form__row">
+                  <div class="form-group">
+                    <label class="form-group__label" for="contact-name">Name</label>
+                    <input class="form-group__input" type="text" id="contact-name" name="name" placeholder="John Doe"
+                      required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-group__label" for="contact-email">Email</label>
+                    <input class="form-group__input" type="email" id="contact-email" name="email"
+                      placeholder="john@example.com" required>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-group__label" for="contact-message">Message</label>
+                  <textarea class="form-group__textarea" id="contact-message" name="message" rows="5"
+                    placeholder="Tell me about your project..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary contact-form__submit" id="contact-submit">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__name">Aji Ihsan Bayumi</span>
+        <p class="footer__copy">&copy; <span id="copyright-year">2024</span>. Building the future of web with precision.
+        </p>
+      </div>
+      <div class="footer__links">
+        <a class="footer__link" href="#" id="footer-linkedin">LinkedIn</a>
+        <a class="footer__link" href="#" id="footer-github">GitHub</a>
+        <a class="footer__link" href="mailto:ajiihsanbayumi@gmail.com" id="footer-email">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
